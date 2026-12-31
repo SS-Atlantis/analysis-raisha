@@ -25,7 +25,7 @@ mammals = {
     
 other_fish = {
     'benthopelagic':'Benthopelagic', 'small pelagic':'Small_pelagic_fish', 'small demersal':'Small_Demersal_fish', 
-    'large demersal':'Large_Demersal_fish', 'small flatfish':'Small_Flatfish', 'large flatfish':'Large_Flatfish',
+    'large demersal':'Large_Demersal_fish', #'small flatfish':'Small_Flatfish', 'large flatfish':'Large_Flatfish',
 }
 
 named_fish = {
@@ -39,7 +39,7 @@ large_pelagic_fish = {
 
 small_pelagic_fish = {
     'small pelagic':'Small_pelagic_fish', 'sandlance':'Sandlance', 
-    'rockfish':'Rockfish', 'pacific herring':'Pacific_herring',
+    'pacific herring':'Pacific_herring',
 }
 
 small_demersal_fish = {
@@ -48,7 +48,7 @@ small_demersal_fish = {
 }
 
 large_demersal_fish = {
-    'large demersal':'Large_Demersal_fish', 'large flatfish':'Large_Flatfish',
+    'large demersal':'Large_Demersal_fish', #'large flatfish':'Large_Flatfish',
 }
 
 salmon = {
@@ -81,7 +81,7 @@ vegetation = { #benthic, 1 depth
 }
 
 sediment_feeders = { #pelagic, i.e. have > 1 depth level but only exist in the sediment
-    'benthic carnivores':'Benthic_Carniv', 'deposit feeders':'Deposit_Feeder', 'sedimentary bacteria': 'Sed_Bact',
+    'benthic carnivores':'Benthic_Carniv', 'deposit feeders':'Deposit_Feeder', #'sedimentary bacteria': 'Sed_Bact',
 }
     
 shellfish = { #benthic, 1 depth
@@ -274,7 +274,7 @@ base_biomass = {'Pelag_Bact':10000,'PicoPhytopl': 10000, 'Diatom':10000,'MicroZo
 scenarios = {  
     '030':'no_PAH_30d_closure', 
     '090':'no_PAH_90d_closure',
-    '1':'free_PAH',
+    '1':'do_nothing',
     '2':'30d_closure',
     '3':'90d_closure',
     '4':'48h_contain',
